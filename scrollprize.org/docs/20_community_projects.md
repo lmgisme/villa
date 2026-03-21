@@ -372,3 +372,9 @@ For state-of-the-art updates join our [Discord server](https://discord.com/invit
 
 # Contributions
 If you want to contribute and add any resource please submit a PR! 😊🚀
+
+- [Vesuvius Depth Features](https://github.com/lmgisme/vesuvius-depth-features) by Luke Gillespie. 3D depth features for ink detection that generalize across fragments with zero generalization gap. Paganin preprocessing raises cross-fragment AUC from 0.62 to 0.77.
+
+- [Vesuvius Phase Contrast](https://github.com/lmgisme/vesuvius-phase-contrast) by Luke Gillespie. Paganin phase retrieval tool for ESRF BM18 fragment data with Fresnel-number decision framework for when filtering is physically appropriate.
+
+- [Phase Contrast Protocol Model](https://github.com/lmgisme/vesuvius-protocol-model) by Luke Gillespie. First-principles physical model predicting ink detection SNR from scanning protocol parameters. The Fresnel number N_F = p^2/(lambda*z) controls ink visibility: ESRF at N_F~1.6 (near optimal), DLS at N_F~14 (phase contrast lost). Validated against 12 protocols (55/59 correct, 93%), including prospective validation against the VC team's 30+ scroll scans at 9.2um (all show no ink, model predicts <1% ESRF SNR). Naples recommendation: 2m propagation at 54keV recovers 90% of ESRF signal.
