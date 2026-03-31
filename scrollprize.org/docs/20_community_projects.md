@@ -353,6 +353,7 @@ For state-of-the-art updates join our [Discord server](https://discord.com/invit
 - [Kaggle Challenge top ink detection model analysis](https://github.com/ainatersol/Vesuvius-InkDetection/blob/main/additional_findings.md) by Ryan Chesler
 
 - [Ink detection model resolution analysis](https://github.com/MIC-DKFZ/OverthINKingSegmenter/blob/master/vesuvius_followup_writeup.pdf) by Yannick Kirchhoff, Maximilian Rokuss and Benjamin Hamm
+- [Cross-fragment ink signal generalization study](https://github.com/lmgisme/vesuvius-depth-features) by Luke Gillespie. Quantifies which features transfer across scroll fragments using corrected block-level evaluation. 3D depth features show zero generalization gap; Paganin preprocessing raises cross-fragment AUC from 0.62 to 0.77.
 
 ## Other
 
@@ -361,6 +362,8 @@ For state-of-the-art updates join our [Discord server](https://discord.com/invit
 - [Efficient Data Downloader](https://github.com/JamesDarby345/VesuviusDataDownload): scripts to efficiently download data with rclone, by James Darby
 
 - [Improving scroll alignment with image registration](https://github.com/Paul-G2/VesuviusScrollAlignment) Scripts and a report showing how image registration can improve the alignment of scroll volumes scanned at different energies and resolutions, by Paul Geiger
+- - [Paganin phase retrieval tool for ESRF fragments](https://github.com/lmgisme/vesuvius-phase-contrast) by Luke Gismegian. Fresnel-number decision framework and OME-Zarr streaming tool for Paganin phase contrast preprocessing of BM18 ESRF scan data. No full data download required.
+
 
 ### 📦 Materials
 
